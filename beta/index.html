@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Beta</title>
+<meta name="robots" content="noindex">
+<link rel="icon" type="image/svg+xml" href="../favicon.svg">
+<script>
+(function(){
+  var GA_ID = "G-LX2KQHNYM9";
+  var GA_HOSTS = ["moonshotbag.com", "www.moonshotbag.com"];
+  if (GA_HOSTS.indexOf(window.location.hostname) === -1) return;
+  window.dataLayer = window.dataLayer || [];
+  window.gtag = window.gtag || function(){ window.dataLayer.push(arguments); };
+  var s = document.createElement("script");
+  s.async = true;
+  s.src = "https://www.googletagmanager.com/gtag/js?id=" + GA_ID;
+  document.head.appendChild(s);
+  window.gtag("js", new Date());
+  window.gtag("config", GA_ID, { send_page_view: true, anonymize_ip: true });
+})();
+</script>
+<style>
+@font-face{font-family:"Nunito";font-style:normal;font-weight:200 1000;font-display:swap;src:url("../fonts/nunito-variable-latin.woff2") format("woff2")}
+@font-face{font-family:"Fredoka";font-style:normal;font-weight:300 700;font-display:swap;src:url("../fonts/fredoka-variable-latin.woff2") format("woff2")}
+*{box-sizing:border-box}
+html,body{margin:0}
+body{background:#f0ecfc;color:#241550;font:16px/1.45 Nunito,'Segoe UI',system-ui,sans-serif;color-scheme:light}
+:focus-visible{outline:2px solid #6b48d6;outline-offset:2px}
+.top{background:#2C1560;color:#fff;min-height:58px;padding:6px 22px;display:flex;align-items:center}
+.top .brand{display:inline-flex;align-items:center;min-height:44px;font:600 19px/1.1 Fredoka,'Trebuchet MS',sans-serif;letter-spacing:-.048em;color:#fff;text-decoration:none;white-space:pre}
+.top .brand span{color:#9880d8}
+.top :focus-visible{outline-color:#fff}
+@media (max-width:767px){.top{min-height:48px;padding:2px 16px 6px}}
+main{max-width:1180px;margin:0 auto;padding:18px 22px 40px}
+h1{font:600 24px/1.2 Fredoka,'Trebuchet MS',sans-serif;margin:0 0 6px}
+main a{display:inline-flex;align-items:center;min-height:44px;color:#5a2da0;font-weight:700}
+@media (max-width:767px){main{padding:18px 16px 40px}}
+</style>
+</head>
+<body>
+<header class="top"><a class="brand" href="../">Moonshot <span>Bag Designer</span></a></header>
+<main>
+  <h1>Beta</h1>
+  <a href="zipper-overlay/">Zipper overlay designer</a>
+</main>
+</body>
+</html>
